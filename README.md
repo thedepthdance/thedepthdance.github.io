@@ -7,6 +7,7 @@
 - GitHub Pages에서 그대로 동작하도록 모든 경로가 상대 경로입니다.
 - 폰트: `assets/fonts/THEDEPTH-withdot.ttf` (학원 전용 폰트) + Pretendard (CDN)
 - 문의: thedepthdance@gmail.com · 인스타그램 @thedepthdance · blog.naver.com/thedepthdance
+- 검색·AI 노출: `robots.txt`, `sitemap.xml`, `llms.txt`, `index.html`의 JSON-LD(EducationalOrganization + LocalBusiness, FAQPage)와 FAQ 섹션
 
 ## 수정 방법
 

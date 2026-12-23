@@ -1,0 +1,28 @@
+# THE DEPTH DANCE STUDIO — https://thedepthdance.github.io/
+# 모든 검색엔진·AI 크롤러에 공개 페이지를 허용합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://thedepthdance.github.io/sitemap.xml
